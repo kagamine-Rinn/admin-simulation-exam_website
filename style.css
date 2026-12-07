@@ -1,0 +1,63 @@
+body {
+    background: black;
+}
+
+.cont1 {
+    background: cyan;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "a  b";
+    font-size: 1.8rem;
+    padding: 1rem;
+}
+
+.nav1 {
+    justify-self: start;
+}
+
+.nav2 {
+    justify-self: end;
+}
+
+.nav2 button {
+    font-size: 1.5rem;
+}
+
+.navimage {
+    aspect-ratio: 1/1;
+    width: 1.5rem;
+    border-radius: 50%;
+}
+
+.main {
+    display: grid;
+    grid-template-columns: repeat(20, minmax(0, 1fr));
+    grid-template-areas:
+        "a  b  c";
+    padding: 1rem;
+    background: blue;
+    gap: 1rem;
+
+}
+
+.contimage {
+    width: 10vw;
+    margin: auto;
+}
+
+.cont2 {
+
+    justify-self: center;
+    height: fit-content;
+    padding: 0.3rem;
+    background: cyan;
+}
+
+.cont3 {
+    justify-self: center;
+}
+
+.cont4 {
+    justify-self: center;
+}
