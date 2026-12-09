@@ -31,14 +31,16 @@ body {
 }
 
 .main {
-    display: grid;
-    grid-template-columns: repeat(20, minmax(0, 1fr));
-    grid-template-areas:
-        "a  b  c";
-    padding: 1rem;
     background: blue;
-    gap: 1rem;
-
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  overflow-y: auto;
+}
+@media (max-width: 600px) {
+    .main {
+        grid-template-column: 1fr;
+    }
 }
 
 .contimage {
